@@ -1,0 +1,75 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        // === PREMIUM WATER-INSPIRED PALETTE ===
+        'primary': { DEFAULT: '#0f766e', hover: '#115e59', light: '#ccfbf1', dark: '#0d4f4b' },
+        'secondary': { DEFAULT: '#0284c7', hover: '#0369a1', light: '#bae6fd', dark: '#0c4a6e' },
+        'accent': { DEFAULT: '#06b6d4', hover: '#0891b2', light: '#cffafe', dark: '#164e63' },
+        'tertiary': { DEFAULT: '#7c3aed', hover: '#6d28d9', light: '#f3e8ff', dark: '#581c87' },
+        'success': { DEFAULT: '#059669', hover: '#047857', light: '#d1fae5' },
+        'warning': { DEFAULT: '#d97706', hover: '#b45309', light: '#fef3c7' },
+        'error': { DEFAULT: '#dc2626', hover: '#b91c1c', light: '#fee2e2' },
+        'neutral': { 50: '#fafafa', 100: '#f5f5f5', 200: '#e5e5e5', 300: '#d4d4d4', 400: '#a3a3a3', 500: '#737373', 600: '#525252', 700: '#404040', 800: '#262626', 900: '#171717' },
+        'bg-main': '#f8fafc',
+        'bg-card': '#ffffff',
+        'bg-subtle': '#f0f9ff',
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['Poppins', 'system-ui', 'sans-serif'],
+        heading: ['Outfit', 'system-ui', 'sans-serif'],
+        mono: ['JetBrains Mono', 'Courier New', 'monospace'],
+      },
+      backgroundImage: {
+        'gradient-primary': 'linear-gradient(135deg, #0f766e 0%, #0284c7 50%, #06b6d4 100%)',
+        'gradient-secondary': 'linear-gradient(135deg, #0284c7 0%, #06b6d4 100%)',
+        'gradient-soft': 'linear-gradient(135deg, #ccfbf1 0%, #bae6fd 100%)',
+        'gradient-dark': 'linear-gradient(135deg, #0d4f4b 0%, #0c4a6e 100%)',
+        'mesh-primary': 'radial-gradient(at 20% 50%, #ccfbf1 0%, transparent 50%), radial-gradient(at 80% 80%, #bae6fd 0%, transparent 50%)',
+        'mesh-secondary': 'radial-gradient(at 40% 40%, #f3e8ff 0%, transparent 60%), radial-gradient(at 60% 70%, #cffafe 0%, transparent 60%)',
+      },
+      boxShadow: {
+        'primary': '0 10px 30px -5px rgba(15, 118, 110, 0.2)',
+        'secondary': '0 10px 30px -5px rgba(2, 132, 199, 0.2)',
+        'accent': '0 10px 30px -5px rgba(6, 182, 212, 0.2)',
+        'tertiary': '0 10px 30px -5px rgba(124, 58, 237, 0.2)',
+        'elevated': '0 20px 40px -10px rgba(0, 0, 0, 0.08)',
+        'card': '0 4px 12px -2px rgba(0, 0, 0, 0.06)',
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.5s ease-out',
+        'fade-up': 'fadeUp 0.6s ease-out',
+        'scale-in': 'scaleIn 0.4s ease-out',
+        'float': 'float 5s ease-in-out infinite',
+        'pulse-soft': 'pulseSoft 3s ease-in-out infinite',
+        'shimmer': 'shimmer 2.5s infinite',
+        'gradient-shift': 'gradientShift 6s ease infinite',
+      },
+      keyframes: {
+        fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+        fadeUp: { '0%': { opacity: '0', transform: 'translateY(16px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+        scaleIn: { '0%': { opacity: '0', transform: 'scale(0.95)' }, '100%': { opacity: '1', transform: 'scale(1)' } },
+        float: { '0%, 100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-12px)' } },
+        pulseSoft: { '0%, 100%': { opacity: '1' }, '50%': { opacity: '0.7' } },
+        shimmer: { 'from': { backgroundPosition: '-200% 0' }, 'to': { backgroundPosition: '200% 0' } },
+        gradientShift: { '0%, 100%': { backgroundPosition: '0% 50%' }, '50%': { backgroundPosition: '100% 50%' } },
+      },
+      borderRadius: {
+        'xs': '6px',
+        'sm': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        '2xl': '20px',
+        '3xl': '24px',
+      },
+    },
+  },
+  plugins: [],
+}
